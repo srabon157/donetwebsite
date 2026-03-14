@@ -1,0 +1,203 @@
+.hero {
+  display: flex;
+  gap: 20%;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10%;
+}
+.heding {
+  font-size: 60px;
+}
+
+.picture {
+  position: relative;
+}
+
+.postion {
+  position: absolute;
+  left: -170px;
+  bottom: 100px;
+  z-index: -10;
+}
+.kk {
+  margin-bottom: 10%;
+  width: 100%;
+}
+.opacity {
+  opacity: 0.6;
+}
+.btn {
+  background-color: rgba(255, 89, 89, 1);
+  color: aliceblue;
+  padding: 20px;
+  border-radius: 20px;
+  border: none;
+}
+.ankr {
+  font-size: 20px;
+  text-decoration: none;
+  margin-left: 3%;
+}
+
+.head {
+  text-align: center;
+}
+.box {
+  padding: 40px;
+  border-radius: 10px;
+  background-color: rgb(165, 165, 165);
+}
+.box-container {
+  display: flex;
+  gap: 2%;
+  font-size: 30px;
+  margin-top: 5%;
+  justify-content: center;
+  align-items: center;
+}
+.box-dif {
+  border: rgba(255, 89, 89, 1) 1px solid;
+  padding: 40px;
+  color: tomato;
+  border-radius: 10px;
+  background-color: rgba(255, 238, 238, 1);
+}
+.other-prement {
+  text-align: center;
+  margin-top: 200px;
+}
+.horijentel {
+  width: 765px;
+}
+.card-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background-color: rgba(79, 157, 166, 0.1);
+  padding: 50px;
+  height: 200px;
+  border-radius: 2%;
+  width: 280px;
+}
+.card-2 {
+  background-color: rgba(230, 228, 153, 0.1);
+  padding: 50px;
+  height: 200px;
+  border-radius: 2%;
+  width: 280px;
+}
+.card-3 {
+  background-color: rgba(255, 89, 89, 0.1);
+  padding: 50px;
+  height: 200px;
+  border-radius: 2%;
+  width: 280px;
+}
+
+.container {
+  background: rgba(255, 244, 214, 1);
+  padding: 60px 60px 120px 120px;
+}
+
+.subscribe-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.subscribe-box input {
+  padding: 15px;
+  width: 300px;
+  border: none;
+  background: #cfcfcf;
+  outline: none;
+}
+
+.subscribe-box button {
+  padding: 15px 30px;
+  border: none;
+  background: #ff4d4d;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+footer {
+  background-color: black;
+  text-align: center;
+  color: aliceblue;
+  margin-top: 20px;
+  padding: 30px;
+}
+.photo{
+
+  width: 100%;
+}
+@media screen and (max-width: 576px) {
+  .hero,
+  .head {
+    flex-direction: column;
+    padding: 40px;
+    text-align: center;
+  }
+
+  .box-container {
+    flex-direction: column;
+  }
+
+  .box,
+  .box-dif {
+    margin-top: 20px;
+  }
+
+  .card-container {
+    flex-direction: column;
+  }
+
+  .RES{
+        margin-bottom: 20px;
+  }
+ .postion{
+
+display: none; 
+}
+}
+
+
+@media screen and (min-width:576px) and (max-width:992px) {
+
+     .hero,
+  .head {
+    flex-direction: column;
+    padding: 40px;
+    text-align: center;
+  }
+
+  .box-container {
+    flex-direction: column;
+  }
+
+  .box,
+  .box-dif {
+    margin-top: 20px;
+  }
+
+  .card-container {
+    flex-direction: column;
+  }
+
+  .RES{
+        margin-bottom: 20px;
+  }
+  .other-prement{
+
+
+ 
+  }
+    
+}
